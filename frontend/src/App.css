@@ -1,0 +1,74 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+.container {
+  width: 60%;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  flex: 1;
+  padding: 10px;
+}
+
+.form button {
+  background: green;
+  color: white;
+  padding: 10px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #eee;
+}
+
+.edit-btn {
+  background: blue;
+  color: white;
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 20px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 5px 10px;
+    border: none;
+  border-radius: 20px;
+}
+
+.status {
+  padding: 3px 6px;
+  border-radius: 4px;
+  color: white;
+}
+
+.pending {
+  background: orange;
+}
+
+.completed {
+  background: green;
+}
